@@ -1,0 +1,8 @@
+{
+  "name": "BUILD & BLAST",
+  "description": "Roll, Build, Battle, Win! A real-time multiplayer 3D anime arcade dice and paintball battle game for 2-6 players.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
